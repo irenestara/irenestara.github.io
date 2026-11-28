@@ -21,3 +21,6 @@ I am currently pursuing a Master's degree in
 [The main repository](https://github.com/ale66/learn-web.git) for the Web Communication course, containing lessons and exercises.
 [Web playground](https://github.com/ale66/learn-web-playground-2026-27.git) for exploring web publishing by commiting html pages to personal subfolders.
 [My personal project](https://github.com/irenestara/irenestara.github.io-my-repo.git) developed as part of the Web Communication course.
+
+## Campus in Via Conservatorio 7
+![alt text](Dipartimento.jpg)
