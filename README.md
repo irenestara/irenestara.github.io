@@ -23,4 +23,4 @@ I am currently pursuing a Master's degree in
 [My personal project](https://github.com/irenestara/irenestara.github.io-my-repo.git) developed as part of the Web Communication course.
 
 ## Campus in Via Conservatorio 7
-![alt text](Dipartimento.jpg)
+![alt text](imgs/Dipartimento.jpg)
